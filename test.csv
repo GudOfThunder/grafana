@@ -1,2 +1,2 @@
-"line", "machine", "product", "start", "stop"
-"1", "1", "steel", "10:30:20", "15:40:10"
+"line", "machine", "product", "date", "start", "stop"
+"1", "1", "steel","12/10", "10:30:20", "15:40:10"
